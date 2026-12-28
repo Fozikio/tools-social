@@ -1,7 +1,7 @@
 # @fozikio/tools-social
 
 > **Built into cortex-engine v1.0.0+**
-> These tools are now included in [`@fozikio/cortex-engine`](https://github.com/Fozikio/cortex-engine) core — no separate install needed. This package remains available for use with cortex-engine **v0.x only**. If you're on v1.0.0+, just install `@fozikio/cortex-engine`.
+> These tools are now included in [`@fozikio/cortex-engine`](https://github.com/Fozikio/cortex-engine) core â€” no separate install needed. This package remains available for use with cortex-engine **v0.x only**. If you're on v1.0.0+, just install `@fozikio/cortex-engine`.
 
 
 Social cognition plugin for cortex-engine. Track interaction patterns and social signals inferred from sessions, Discord, Reddit, and other sources.
@@ -21,19 +21,13 @@ npm install @fozikio/tools-social
 
 ## Usage
 
+List the package under `plugins` in your cortex config (`.fozikio/agent.yaml`, or `.fozikio/config.yaml` if you have no `agent.yaml`). The engine imports it and registers its tools:
+
 ```yaml
-# cortex-engine config
-plugins:
-  - package: "@fozikio/tools-social"
-```
-
-```typescript
-import socialPlugin from "@fozikio/tools-social";
-import { CortexEngine } from "@fozikio/cortex-engine";
-
-const engine = new CortexEngine({
-  plugins: [socialPlugin],
-});
+cortex:
+  store: sqlite
+  plugins:
+    - "@fozikio/tools-social"
 ```
 
 ## Documentation
